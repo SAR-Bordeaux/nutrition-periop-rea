@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover" />
 <meta name="apple-mobile-web-app-capable" content="yes" />
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-<meta name="apple-mobile-web-app-title" content="NAR 2026" />
+<meta name="apple-mobile-web-app-title" content="Nutrition" />
 <meta name="mobile-web-app-capable" content="yes" />
-<title>NAR 2026 — Nutrition</title>
+<title>Nutrition périopératoire et réanimation</title>
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
@@ -1251,7 +1251,7 @@ function flashSynthese(F){
     its.filter(x => x!==cer && x!==nut).forEach(x => parts.push(`${x.nom} ${flashTxt(x.dose)}${x.opt ? ' (optionnel : ' + flashTxt(x.why).replace(/^Si /,'si ').replace(/[()]/g,'') + ')' : ''}`));
     if (parts.length) L.push('Micronutriments : ' + parts.join(' ; ') + '.');
   }
-  L.push('Selon l\'appli nutrition NAR 2026 (RFE SFAR/HAS 2026).');
+  L.push('Selon l\'appli nutrition périopératoire et réanimation (RFE SFAR/HAS 2026).');
   return L.join('\n');
 }
 function renderFlash(){
@@ -2858,7 +2858,7 @@ function render(){
   { const n = document.querySelector('nav'); if (n) window.__navScroll = n.scrollLeft; }
   app.innerHTML = `
     <header>
-      <div class="eyebrow"><span class="badge">NAR 2026</span><button class="new-pt" id="btn-new-pt" title="Effacer toutes les saisies">↺ Nouveau patient</button></div>
+      <div class="eyebrow"><span class="badge">Périop &amp; Réa</span><button class="new-pt" id="btn-new-pt" title="Effacer toutes les saisies">↺ Nouveau patient</button></div>
       <h1>Assistant nutrition en réanimation</h1>
     </header>
     <div class="nav-wrap"><button class="nav-arrow left" aria-label="Onglets précédents">‹</button>

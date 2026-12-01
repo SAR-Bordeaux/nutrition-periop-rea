@@ -1,6 +1,6 @@
 {
-  "name": "Nutrition en réanimation",
-  "short_name": "Nutrition réa",
+  "name": "Nutrition périopératoire et réanimation",
+  "short_name": "Nutrition",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
